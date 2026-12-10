@@ -1,0 +1,15 @@
+node_modules/
+# Fetched at setup (npm run setup) from the pinned starter-kit commit —
+# unlicensed upstream files, never committed. See guard/lib/README.md.
+guard/lib/env_and_rpc.mjs
+guard/lib/gas_sizer.mjs
+.env
+.env.*
+!.env.example
+.secrets/
+reports/
+*.pem
+*.key
+*.keystore
+keystore*.json
+.DS_Store
